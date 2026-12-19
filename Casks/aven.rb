@@ -1,9 +1,9 @@
 cask "aven" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.56"
-  sha256 arm:   "4f1298af661de0166e5142852abffeb0d77e3751f22db121db95de1103b4a280",
-         intel: "97ff350083983719c7ca3f7e1a9f47de0311e6bde5c22b7000b442dd48927936"
+  version "0.1.57"
+  sha256 arm:   "cc7ec9622fa0baf9f118015173ebff19493addb3b73db5911c4f5c7cee448d5d",
+         intel: "48e2eeb9bed28eb8157272bb4e532182f430490c98dd7db57ce660c471489823"
 
   url "https://github.com/raine/aven/releases/download/v#{version}/Aven-#{arch}.dmg"
   name "Aven"

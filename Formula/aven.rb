@@ -1,26 +1,26 @@
 class Aven < Formula
   desc "Local-first task manager CLI and sync server"
   homepage "https://github.com/raine/aven"
-  version "0.1.56"
+  version "0.1.57"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/raine/aven/releases/download/v0.1.56/aven-darwin-arm64-app.tar.gz"
-      sha256 "0b56304258ebe483c83576221be367e09184f949ae853dd99d8f059699c223a0"
+      url "https://github.com/raine/aven/releases/download/v0.1.57/aven-darwin-arm64-app.tar.gz"
+      sha256 "291fc8799d5a94bc9cf871564b9bb9190c31381f3b48e1ab99aac92c0a0b0881"
     else
-      url "https://github.com/raine/aven/releases/download/v0.1.56/aven-darwin-amd64-app.tar.gz"
-      sha256 "a29c3947c716f9bead8134f789ce337f9656b1a496a9134b2191414e6d91a038"
+      url "https://github.com/raine/aven/releases/download/v0.1.57/aven-darwin-amd64-app.tar.gz"
+      sha256 "e8df9be38a1b846d801b9c18c4d5d0dea8c34afe8d16ccbc59513b4cdd8364b6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/raine/aven/releases/download/v0.1.56/aven-linux-arm64.tar.gz"
-      sha256 "f8e36e9ef62642fa62f5a1999acafcd4bb15a11686995f23ea2b518a17f4057f"
+      url "https://github.com/raine/aven/releases/download/v0.1.57/aven-linux-arm64.tar.gz"
+      sha256 "076a5c38fce62a76f80895002422c6397f68b75c55afa94b7ab64ec0449c9dd8"
     else
-      url "https://github.com/raine/aven/releases/download/v0.1.56/aven-linux-amd64.tar.gz"
-      sha256 "ec3a8066aaa2e014bc40bd30973b9f7a8603b262efa33690f407ded00238cbb1"
+      url "https://github.com/raine/aven/releases/download/v0.1.57/aven-linux-amd64.tar.gz"
+      sha256 "a38b16c8788f08637cddd56e50bc6bf811e7db520b7bc8b212ac1ad72d953eef"
     end
   end
 
